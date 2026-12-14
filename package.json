@@ -1,8 +1,8 @@
 {
   "name": "dsh-shangwuxing",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
-  "description": "上五星经营助手 — DeepSeek Harness connector: one-click OAuth to the Shangwuxing store-operations MCP (68 tools: scheduling, attendance, forecasting, stores, billing). 装好后点一次浏览器授权即可用。",
+  "description": "上五星经营助手 — DeepSeek Harness connector: one-click OAuth to the Shangwuxing store-operations MCP (scheduling, attendance, forecasting with self-serve ledger import, stores, billing). 装好后点一次浏览器授权即可用。",
   "keywords": [
     "deepseek",
     "harness",
@@ -21,10 +21,12 @@
   },
   "exports": {
     "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
+    "./icon": "./icon.svg",
+    "./account": "./account.js"
   },
   "files": [
     "cordis.patch.yml",
+    "account.js",
     "locale/*.json",
     "docs",
     "icon.svg",
