@@ -1,0 +1,16 @@
+# dsh-shangwuxing — 上五星经营助手 MCP 连接壳
+# 纯配置 bundle：插入 @deepseek-ai/dsh-mcp-client 行，OAuth 走 DSH 显式授权。
+# 注意：failOnStartupError 必须为 false——新客户未授权时连接进 waiting-authorization，
+# 不得阻断 profile 启动（官方 README「strict startup」条款）。
+- insert:
+    - id: dsh-shangwuxing
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: shangwuxing
+        transport: streamable-http
+        url: https://mcp.resto.zoushiwo.com/mcp
+        toolLoading: on-demand
+        oauth:
+          credentialKey: mcp-client/shangwuxing
+          scope: mcp.read mcp.write
+        failOnStartupError: false

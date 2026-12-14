@@ -1,0 +1,39 @@
+{
+  "name": "dsh-shangwuxing",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "上五星经营助手 — DeepSeek Harness connector: one-click OAuth to the Shangwuxing store-operations MCP (68 tools: scheduling, attendance, forecasting, stores, billing). 装好后点一次浏览器授权即可用。",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "marketplace",
+    "mcp",
+    "shangwuxing",
+    "resto"
+  ],
+  "license": "MIT",
+  "author": "西安山行道网络科技有限公司",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abelwuxin/dsh-shangwuxing.git"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "homepage": "https://github.com/abelwuxin/dsh-shangwuxing#readme"
+}
